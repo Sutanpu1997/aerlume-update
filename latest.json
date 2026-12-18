@@ -1,0 +1,8 @@
+{
+  "version": "0.4.7",
+  "date": "2026-12-18",
+  "url_ja": "",
+  "url_en": "",
+  "notes_ja": "・新しい版が出たときに画面でお知らせするようになりました（詳細画面で止められます）",
+  "notes_en": "- Aerlume now tells you when a new version is available (you can turn this off in the Details panel)"
+}
